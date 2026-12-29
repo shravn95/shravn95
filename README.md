@@ -2,12 +2,13 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=2000&color=ffffff&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Shravan+👋;🚀+Dreaming+big+%26+shipping+fast+🚀" alt="Typing Animation"/>
 </h1>
 
-<img align="left" src="./assets/retro2_live.gif" width="400">
+<img align="left" src="./assets/retro2_live.gif" width="400" margin-right="10px">
 
 🚀 **21 y/o Software Engineer | Full-Stack Developer**
 
 💻 Building with **TypeScript, JavaScript, Next.js, Node.js**
 
+<br>
 <br>
 <br>
 <br>
