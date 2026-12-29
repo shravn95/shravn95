@@ -10,9 +10,6 @@
 
 <br>
 <br>
-<br>
-<br>
-<br>
 
 ## ⚡ Tech Stack
 
