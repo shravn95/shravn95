@@ -8,8 +8,6 @@
 
 💻 Building with **TypeScript, JavaScript, Next.js, Node.js**
 
-🌍 Working towards remote dev opportunities
-
 <br>
 <br>
 <br>
